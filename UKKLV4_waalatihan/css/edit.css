@@ -1,0 +1,132 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Latar Belakang Utama Layar (Abu-abu Sedang) */
+body {
+    background-color: #d1d5db; 
+    color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Wrapper Utama */
+.main-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Kotak Form Edit (Abu-abu Muda Solid, Bukan Putih) */
+.form-card {
+    background-color: #f3f4f6; 
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    border-top: 5px solid #dc2626; /* Aksen garis merah tebal di bagian atas */
+}
+
+.form-card h2 {
+    color: #111827;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Form Controls */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Gaya Kolom Input & Dropdown Select (Abu-abu Kontras) */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #9ca3af; /* Border abu-abu tegas */
+    border-radius: 8px;
+    background-color: #e5e7eb; /* Warna dasar dalam kolom */
+    font-size: 15px;
+    color: #111827;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Efek Interaktif (Hover & Focus) */
+input:hover, select:hover {
+    border-color: #4b5563;
+}
+
+input:focus, select:focus {
+    background-color: #f9fafb; /* Sedikit terang saat mengetik agar tulisan jelas */
+    border-color: #dc2626; /* Border beralih ke warna merah */
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}
+
+/* Tata Letak Tombol */
+.button-container {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btn-save,
+.btn-cancel {
+    flex: 1;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Tombol Simpan Perubahan (Merah) */
+.btn-save {
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-save:hover {
+    background-color: #b91c1c; /* Merah gelap saat kursor di atasnya */
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+/* Tombol Batal (Abu-abu Gelap Kontras) */
+.btn-cancel {
+    background-color: #9ca3af;
+    color: #1f2937;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-cancel:hover {
+    background-color: #4b5563;
+    color: #ffffff;
+}
+
+/* Optimasi Tampilan Layar HP */
+@media (max-width: 480px) {
+    .form-card {
+        padding: 25px 20px;
+    }
+}

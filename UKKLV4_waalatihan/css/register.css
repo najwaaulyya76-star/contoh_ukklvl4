@@ -1,0 +1,152 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Latar Belakang Utama Layar (Abu-abu Sedang) */
+body {
+    background-color: #d1d5db; 
+    color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container Utama */
+.main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Kotak Form Register (Abu-abu Muda Solid) */
+.register-card {
+    background-color: #f3f4f6; /* Abu-abu muda, bukan putih */
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    border-top: 5px solid #dc2626; /* Aksen garis merah tebal di atas */
+}
+
+/* Bagian Judul / Header */
+.header-section {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.header-section h2 {
+    color: #111827;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.header-section p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Form & Input Group */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Kolom Input & Select (Abu-abu Kontras) */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #9ca3af; /* Border abu-abu tegas */
+    border-radius: 8px;
+    background-color: #e5e7eb; /* Warna dalam input abu-abu */
+    font-size: 15px;
+    color: #111827;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Efek Interaktif (Hover & Focus) */
+input:hover, select:hover {
+    border-color: #4b5563;
+}
+
+input:focus, select:focus {
+    background-color: #f9fafb; /* Sedikit terang saat mengetik agar kontras */
+    border-color: #dc2626; /* Berubah merah saat aktif */
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}
+
+/* Tombol Register (Merah Utama) */
+.btn-register {
+    width: 100%;
+    padding: 14px;
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+    background-color: #b91c1c; /* Merah lebih gelap saat di-hover */
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+/* Bagian Bawah / Link ke Login */
+.footer-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.footer-link a {
+    color: #dc2626; /* Link berwarna merah */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.footer-link a:hover {
+    color: #b91c1c;
+    text-decoration: underline;
+}
+
+/* Optimasi Tampilan Smartphone */
+@media (max-width: 480px) {
+    .register-card {
+        padding: 30px 20px;
+    }
+    
+    .header-section h2 {
+        font-size: 22px;
+    }
+}
